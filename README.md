@@ -49,5 +49,3 @@ TaskBuddy/
 ├── package.json
 └── README.md
 
-## 📂 Project Structure
-
