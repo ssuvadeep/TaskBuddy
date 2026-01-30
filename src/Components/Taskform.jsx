@@ -1,27 +1,59 @@
-export default function Taskform() {
+import { useState } from "react";
+
+export default function Taskform({ addTask }) {
+  const [task, setTask] = useState("");
+  const [priority, setPriority] = useState("medium");
+  const [category, setCategory] = useState("general");
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (task.trim() === "") return;
+
+    addTask({
+      text: task,
+      priority,
+      category,
+      completed: false,
+    });
+
+    setTask("");
+    setPriority("medium");
+    setCategory("general");
+  };
+
   return (
-    // Create Task Form UI here
-    <form>
-      <div>
-        <input type="text" placeholder="Enter your task"/>
+    <form onSubmit={handleSubmit} className="task-form">
+      {/* THIS id="inp" IS REQUIRED */}
+      <div id="inp">
+        <input
+          type="text"
+          placeholder="Enter your task"
+          value={task}
+          onChange={(e) => setTask(e.target.value)}
+        />
         <button type="submit">Add Task</button>
       </div>
 
-      <div>
-        <select>
+      {/* THIS id="btns" IS REQUIRED */}
+      <div id="btns">
+        <select
+          value={priority}
+          onChange={(e) => setPriority(e.target.value)}
+        >
           <option value="high">High</option>
           <option value="medium">Medium</option>
           <option value="low">Low</option>
         </select>
-      </div>
 
-      <div>
-        <select>
-           <option value="general">General</option>
+        <select
+          value={category}
+          onChange={(e) => setCategory(e.target.value)}
+        >
+          <option value="general">General</option>
           <option value="work">Work</option>
           <option value="personal">Personal</option>
         </select>
       </div>
     </form>
-  )
+  );
 }
