@@ -4,6 +4,7 @@ export default function Taskform({ addTask }) {
   const [task, setTask] = useState("");
   const [priority, setPriority] = useState("medium");
   const [category, setCategory] = useState("general");
+  const [dueDate, setDueDate] = useState("");
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -13,12 +14,14 @@ export default function Taskform({ addTask }) {
       text: task,
       priority,
       category,
+      dueDate,
       completed: false,
     });
 
     setTask("");
     setPriority("medium");
     setCategory("general");
+    setDueDate("");
   };
 
   return (
@@ -53,6 +56,13 @@ export default function Taskform({ addTask }) {
           <option value="work">Work</option>
           <option value="personal">Personal</option>
         </select>
+
+        <input
+          type="date"
+          value={dueDate}
+          onChange={(e) => setDueDate(e.target.value)}
+          aria-label="Due date"
+        />
       </div>
     </form>
   );

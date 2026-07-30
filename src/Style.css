@@ -8,6 +8,7 @@ html, body {
   font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
   background: #f7f7f8;
   color: #111111;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .App {
@@ -16,8 +17,16 @@ html, body {
   padding: 24px;
 }
 
+/* ---------- Header ---------- */
+
 header {
   margin-bottom: 16px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 header h1 {
@@ -29,6 +38,17 @@ header p {
   margin: 0;
   color: #555;
 }
+
+.theme-toggle {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* ---------- Task form ---------- */
 
 .task-form {
   display: flex;
@@ -54,6 +74,7 @@ header p {
   outline: 0;
   background: transparent;
   font-size: 14px;
+  color: inherit;
 }
 
 #inp button {
@@ -67,15 +88,55 @@ header p {
 
 #btns {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
-#btns select {
+#btns select,
+#btns input[type="date"] {
   padding: 8px 10px;
   border: 1px solid #e5e7eb;
   border-radius: 6px;
   background: #ffffff;
+  color: inherit;
 }
+
+/* ---------- Search + filter ---------- */
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: inherit;
+  font-size: 14px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 16px 0;
+}
+
+.filter-bar button {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: inherit;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.filter-bar button.active-filter {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
+
+/* ---------- Task list ---------- */
 
 .task-list {
   list-style: none;
@@ -92,11 +153,31 @@ header p {
   border: 1px solid #eeeeee;
   border-radius: 8px;
   background: #ffffff;
+  margin-bottom: 8px;
 }
 
 .task-list li.completed {
   text-decoration: line-through;
   opacity: 0.7;
+}
+
+.task-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
 }
 
 .task-list button {
@@ -106,7 +187,30 @@ header p {
   cursor: pointer;
   padding: 6px 8px;
   border-radius: 6px;
+  font-size: 13px;
 }
+
+.task-list button.delete-btn {
+  color: #dc2626;
+}
+
+.overdue {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.due-date {
+  color: #6b7280;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  margin: 24px 0;
+  font-style: italic;
+}
+
+/* ---------- Progress tracker ---------- */
 
 .progress-tracker {
   margin-top: 16px;
@@ -122,6 +226,7 @@ header p {
 .progress {
   height: 100%;
   background: #16a34a;
+  transition: width 0.3s ease;
 }
 
 .clear-btn {
@@ -132,4 +237,46 @@ header p {
   padding: 10px 14px;
   border-radius: 6px;
   cursor: pointer;
+}
+
+/* ---------- Dark mode ---------- */
+
+.App.dark {
+  background: #1a1a1a;
+  color: #f0f0f0;
+}
+
+body:has(.App.dark) {
+  background: #1a1a1a;
+}
+
+.App.dark header p {
+  color: #aaaaaa;
+}
+
+.App.dark .theme-toggle,
+.App.dark #inp,
+.App.dark #btns select,
+.App.dark #btns input[type="date"],
+.App.dark .search-input,
+.App.dark .filter-bar button,
+.App.dark .task-list li {
+  background: #2a2a2a;
+  color: #f0f0f0;
+  border-color: #3a3a3a;
+}
+
+.App.dark .filter-bar button.active-filter {
+  background: #f0f0f0;
+  color: #1a1a1a;
+  border-color: #f0f0f0;
+}
+
+.App.dark #inp button {
+  background: #f0f0f0;
+  color: #1a1a1a;
+}
+
+.App.dark .due-date {
+  color: #9ca3af;
 }
