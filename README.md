@@ -1,67 +1,107 @@
+<div align="center">
+
 # 📝 TaskBuddy
 
-A clean, fast task management app built with React — add, edit, filter, and search your tasks, with dark mode and automatic saving.
+### A clean, fast task management app built with React
 
-🔗 **Live Demo:** [task-buddy-kappa.vercel.app](https://task-buddy-kappa.vercel.app)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Site-61DAFB?style=for-the-badge)](https://task-buddy-kappa.vercel.app)
 
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+</div>
 
 ---
 
+Add, edit, filter, and search your tasks — with dark mode, priority tags, due dates, and automatic saving, all running entirely in your browser.
+
+<br>
+
 ## ✨ Features
 
-- ✅ **Add, edit, and delete tasks** with priority (High/Medium/Low) and category tags
-- 📅 **Due dates** with automatic overdue highlighting
-- 🔍 **Live search** to quickly find any task
-- 🗂️ **Filter tasks** by All / Active / Completed
-- 📊 **Progress tracker** showing completion percentage
-- 🌙 **Dark mode** toggle, remembered across visits
-- 💾 **Persistent storage** — your tasks are saved locally and survive page refreshes
-- 📱 Responsive, clean UI
+| | |
+|---|---|
+| ✅ **Add, Edit & Delete** | Full task CRUD with priority (High/Medium/Low) and category tags |
+| 📅 **Due Dates** | Automatic overdue highlighting |
+| 🔍 **Live Search** | Instantly find any task as you type |
+| 🗂️ **Smart Filters** | View All / Active / Completed tasks |
+| 📊 **Progress Tracker** | Visual completion percentage |
+| 🌙 **Dark Mode** | Toggle theme, remembered across visits |
+| 💾 **Persistent Storage** | Tasks saved locally, survive page refreshes |
+| 📱 **Responsive UI** | Clean design that works on any screen size |
+
+<br>
 
 ## 🛠️ Tech Stack
 
-- **React 19** — component-based UI
-- **Vite** — fast dev server and build tool
-- **CSS3** — custom styling, no framework
-- **localStorage API** — client-side persistence
+<div align="center">
+
+| Layer | Technology |
+|---|---|
+| **UI Library** | React 19 |
+| **Build Tool** | Vite |
+| **Styling** | Custom CSS3, no framework |
+| **Persistence** | Browser localStorage API |
+| **Deployment** | Vercel |
+
+</div>
+
+<br>
+
+## 📸 Screenshots
+
+<!-- Add screenshots here, like this:
+<img src="link-to-screenshot.png" width="700">
+-->
+
+<br>
 
 ## 🚀 Getting Started
 
-Clone the repo and run it locally:
-
-\`\`\`bash
+**1. Clone the repo**
+```bash
 git clone https://github.com/ssuvadeep/TaskBuddy.git
 cd TaskBuddy
+```
+
+**2. Install dependencies**
+```bash
 npm install
+```
+
+**3. Run the dev server**
+```bash
 npm run dev
-\`\`\`
+```
 
-Then open `http://localhost:5173` in your browser.
+**4. Open your browser**
 
-### Build for production
+http://localhost:5173/
 
-\`\`\`bash
+**Build for production:**
+```bash
 npm run build
-\`\`\`
+```
+
+<br>
 
 ## 📂 Project Structure
 
-\`\`\`
 TaskBuddy/
 ├── src/
-│   ├── Components/
-│   │   ├── Taskform.jsx       # Add new tasks
-│   │   ├── TaskList.jsx       # Display, edit, complete, delete tasks
-│   │   └── Progresstracker.jsx # Completion progress bar
-│   ├── App.jsx                 # Main app logic & state
-│   ├── Style.css                # Global styles + dark mode
-│   └── main.jsx                 # Entry point
+│ ├── Components/
+│ │ ├── Taskform.jsx # Add new tasks
+│ │ ├── TaskList.jsx # Display, edit, complete, delete tasks
+│ │ └── Progresstracker.jsx # Completion progress bar
+│ ├── App.jsx # Main app logic & state
+│ ├── Style.css # Global styles + dark mode
+│ └── main.jsx # Entry point
 ├── public/
 └── package.json
-\`\`\`
+
+
+<br>
 
 ## 📌 Roadmap
 
@@ -69,10 +109,21 @@ TaskBuddy/
 - [ ] Task categories with color tags
 - [ ] Export tasks to CSV/JSON
 
+<br>
+
 ## 📄 License
 
 This project is open source under the [MIT License](LICENSE).
 
----
+<br>
 
-Made with ❤️ by [ssuvadeep](https://github.com/ssuvadeep)
+## 👤 Author
+
+**Suvadeep Samanta**
+
+<div align="center">
+
+*Built to practice React state management and component design*
+
+</div>
+
