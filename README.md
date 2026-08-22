@@ -51,9 +51,8 @@ Add, edit, filter, and search your tasks — with dark mode, priority tags, due 
 
 ## 📸 Screenshots
 
-<!-- Add screenshots here, like this:
-<img src="link-to-screenshot.png" width="700">
--->
+<img width="1916" height="872" alt="image" src="https://github.com/user-attachments/assets/5a2e578a-8778-408e-8f0a-562858368766" />
+
 
 <br>
 
